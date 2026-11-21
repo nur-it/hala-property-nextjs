@@ -6,23 +6,22 @@ import { AiProvider } from "@/contexts/AiContext";
 import "./globals.css";
 
 export const metadata = {
-  title: "Hala Property",
-  description: "The Future of Real Estate",
+  title: "",
+  description: "",
 };
 
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
-      <body className="relative min-h-screen  ">
+      <body className="relative min-h-screen">
         <AiProvider>
-          <div className="sticky top-0 left-0  w-full z-50  ">
+          <div className="sticky top-0 left-0 w-full z-50">
             <Navbar />
           </div>
           <div>
             <NavSmall />
           </div>
-          <main className="relative  ">{children}</main>
-
+          <main className="relative">{children}</main>
           <Footer />
           <NavBottom />
         </AiProvider>
