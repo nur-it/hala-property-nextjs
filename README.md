@@ -89,8 +89,6 @@ react-tailwind-starter/
 └── README.md
 ```
 
-## Getting Started
-
 ### Prerequisites
 
 Ensure you have **Node.js** and **npm** or **yarn** installed.
